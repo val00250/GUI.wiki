@@ -43,3 +43,42 @@ function init(){
 <body onLoad="Javascript:init();">
 }}}
 
+
+== サンプル ==
+
+
+{{{
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
+    <title>
+    Webサービスサンプル
+    </title>
+    <!-- ヘッダ部分 -->
+    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
+    <script type="text/javascript" src="expGuiDateTime.js?key=rnwfzKX4rvNVZYat"></script>
+    <!-- 初期化スクリプト部分 -->
+    <script type="text/javascript">
+      <!--
+var dateTimeApp;// 日付入力パーツ
+/*
+ * パーツを初期化
+ */
+function init(){
+  // 日付入力パーツ初期化
+  dateTimeApp = new expGuiDateTime(document.getElementById("dateTime"));
+  dateTimeApp.dispDateTime();
+}
+// -->
+    </script>
+  </head>
+  <body onLoad="Javascript:init();">
+    <!-- パーツ表示部分 -->
+    <div id="dateTime"></div>
+  </body>
+</html>
+}}}
+
+[wiki:html5_demo_3 次のプラクティスへ]
+
+[wiki:html5_demo 戻る]
