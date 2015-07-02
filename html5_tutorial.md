@@ -64,23 +64,23 @@
 
 ## 2.基本機能
 
-1. **[wiki:html5_tutorial_DateTime 日付入力パーツ]**
-1. **[wiki:html5_tutorial_Station 駅名入力パーツ]**
-1. **[wiki:html5_tutorial_Condition 探索条件パーツ]**
-1. **[wiki:html5_tutorial_Landmark ランドマークパーツ]**
-1. **[wiki:html5_tutorial_Coupon 回数券情報パーツ]**
-1. **[wiki:html5_tutorial_Course 経路表示パーツ]**
-1. **[wiki:html5_tutorial_StationInfo 駅情報パーツ]**
-1. **[wiki:html5_tutorial_Rail 路線情報パーツ]**
-1. **[wiki:html5_tutorial_StationTimeTable 駅時刻表パーツ]**
-1. **[wiki:html5_tutorial_SectionTimeTable 区間時刻表パーツ]**
-1. **[wiki:html5_tutorial_TrainTimeTable 列車時刻表パーツ]**
-1. **[wiki:html5_tutorial_Repayment 定期払戻計算パーツ]**
-1. **[wiki:html5_tutorial_Divided 分割計算パーツ]**
-1. **[wiki:html5_tutorial_Range 範囲探索パーツ]**
-1. **[wiki:html5_tutorial_Map 路線図パーツ]**
-1. **[wiki:html5_tutorial_Version バージョン情報パーツ]**
-1. **[wiki:html5_tutorial_Tools 拡張ツールパーツ]**
+ 1. [日付入力パーツ](html5_tutorial_DateTime)
+ 1. [駅名入力パーツ](html5_tutorial_Station)
+ 1. [探索条件パーツ](html5_tutorial_Condition)
+ 1. [ランドマークパーツ](html5_tutorial_Landmark)
+ 1. [回数券情報パーツ](html5_tutorial_Coupon)
+ 1. [経路表示パーツ](html5_tutorial_Course)
+ 1. [駅情報パーツ](html5_tutorial_StationInfo)
+ 1. [路線情報パーツ](html5_tutorial_Rail)
+ 1. [駅時刻表パーツ](html5_tutorial_StationTimeTable)
+ 1. [区間時刻表パーツ](html5_tutorial_SectionTimeTable)
+ 1. [列車時刻表パーツ](html5_tutorial_TrainTimeTable)
+ 1. [定期払戻計算パーツ](html5_tutorial_Repayment)
+ 1. [分割計算パーツ](html5_tutorial_Divided)
+ 1. [範囲探索パーツ](html5_tutorial_Range)
+ 1. [路線図パーツ](html5_tutorial_Map)
+ 1. [バージョン情報パーツ](html5_tutorial_Version)
+ 1. [拡張ツールパーツ](html5_tutorial_Tools)
 
 ## 3.動作サンプル
 
