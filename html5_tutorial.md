@@ -1,3 +1,5 @@
+= WebAPI Document - GUIソリューション - チュートリアル =
+
 == 1.はじめに ==
 
  * '''ご利用にあたり'''
@@ -79,3 +81,92 @@
  || Android(4.x系) || 4.0 || 標準ブラウザ || 4.1以降は未対応 ||
  || Android(4.x系) || 4.0以降 || Chrome || ||
  || Android(5.x系以降) || 5.0以降 || Chrome || ||
+== 2.基本機能 ==
+
+1. '''[wiki:html5_tutorial_DateTime 日付入力パーツ]'''
+1. '''[wiki:html5_tutorial_Station 駅名入力パーツ]'''
+1. '''[wiki:html5_tutorial_Condition 探索条件パーツ]'''
+1. '''[wiki:html5_tutorial_Landmark ランドマークパーツ]'''
+1. '''[wiki:html5_tutorial_Coupon 回数券情報パーツ]'''
+1. '''[wiki:html5_tutorial_Course 経路表示パーツ]'''
+1. '''[wiki:html5_tutorial_StationInfo 駅情報パーツ]'''
+1. '''[wiki:html5_tutorial_Rail 路線情報パーツ]'''
+1. '''[wiki:html5_tutorial_StationTimeTable 駅時刻表パーツ]'''
+1. '''[wiki:html5_tutorial_SectionTimeTable 区間時刻表パーツ]'''
+1. '''[wiki:html5_tutorial_TrainTimeTable 列車時刻表パーツ]'''
+1. '''[wiki:html5_tutorial_Repayment 定期払戻計算パーツ]'''
+1. '''[wiki:html5_tutorial_Divided 分割計算パーツ]'''
+1. '''[wiki:html5_tutorial_Range 範囲探索パーツ]'''
+1. '''[wiki:html5_tutorial_Map 路線図パーツ]'''
+1. '''[wiki:html5_tutorial_Version バージョン情報パーツ]'''
+1. '''[wiki:html5_tutorial_Tools 拡張ツールパーツ]'''
+== 3.動作サンプル ==
+
+ 下記をクリックすると動作サンプルウィンドウが開きます。
+ ||=サンプル=||=リンク=||
+ ||||=画面サンプル=||
+ || 経路探索 || http://webui.ekispert.com/doc/sample/html5/sample.html ||
+ || 駅の時刻表 || http://webui.ekispert.com/doc/sample/html5/stationTimeTable.html ||
+ || 区間の時刻表 || http://webui.ekispert.com/doc/sample/html5/sectionTimeTable.html ||
+ || 列車の時刻表 || http://webui.ekispert.com/doc/sample/html5/trainTimeTable.html ||
+ || 定期券の払い戻し計算 || http://webui.ekispert.com/doc/sample/html5/repayment.html ||
+ || 定期代/運賃の分割計算 || http://webui.ekispert.com/doc/sample/html5/divided.html ||
+ || 経路を利用した時刻表表示 || http://webui.ekispert.com/doc/sample/html5/courseTimeTable.html ||
+ || 回数券を利用した経路探索 || http://webui.ekispert.com/doc/sample/html5/courseCoupon.html ||
+ || ランドマークを利用した経路探索 || http://webui.ekispert.com/doc/sample/html5/landmarkCourse.html ||
+ ||||=データ取得サンプル=||
+ || 駅情報の取得 || http://webui.ekispert.com/doc/sample/html5/stationInfo.html ||
+ || 路線情報の取得 || http://webui.ekispert.com/doc/sample/html5/railInfo.html ||
+ || 範囲探索 || http://webui.ekispert.com/doc/sample/html5/stationRange.html ||
+ || 回数券情報の表示 || http://webui.ekispert.com/doc/sample/html5/couponList.html ||
+ ||||=路線図=||
+ || 路線図表示サンプル || http://webui.ekispert.com/doc/sample/html5/basic.html ||
+ || 路線図イベント設定サンプル || http://webui.ekispert.com/doc/sample/html5/event.html ||
+ || 路線図駅クリック設定サンプル || http://webui.ekispert.com/doc/sample/html5/click.html ||
+ || 路線図サイズ調整サンプル || http://webui.ekispert.com/doc/sample/html5/table.html ||
+ || 路線図アプリケーションの実例サンプル || http://webui.ekispert.com/doc/sample/html5/powerful.html ||
+ ||||=駅すぱあとの情報=||
+ || データバージョン取得 || http://webui.ekispert.com/doc/sample/html5/dataVersion.html ||
+ ||||=拡張ツール=||
+ || JSON/XML変換 || http://webui.ekispert.com/doc/sample/html5/xmlCourse.html ||
+
+== 4.IE8/IE9での制限 ==
+
+ * '''制限事項'''
+
+ IE8/IE9は標準でJSONに対応していないため、そのままでは利用することが出来ません。
+
+ * '''回避方法'''
+
+ IE8/IE9の場合は"json2.js"等を利用し、JSONへの拡張を行なってください。
+ なお、IE10/IE11やFIrefox、Chromeは標準で対応していますので、追加は不要です。
+
+== 5.ページの文字コードについて ==
+
+ 設置するHTMLファイルの文字コードがUTF-8の場合、下記のUTF-8版GUIのパーツをご利用ください。
+
+ ||=種類=||=ファイル=||
+ ||||||=経路探索=||
+ || 日付入力パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiDateTime.zip ||
+ || 駅名入力パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiStation.zip ||
+ || 探索条件パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiCondition.zip ||
+ || 経路表示パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiCourse.zip ||
+ ||||||=時刻表=||
+ || 駅時刻表パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiStationTimeTable.zip ||
+ || 区間時刻表パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiSectionTimeTable.zip ||
+ || 列車時刻表パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiTrainTimeTable.zip ||
+ ||||||=運賃計算=||
+ || 定期払戻計算パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiRepayment.zip ||
+ || 分割計算パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiRepayment.zip ||
+ ||||||=路線図=||
+ || 路線図パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiMap.zip ||
+ ||||||=ツール=||
+ || ランドマークパーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiLandmark.zip ||
+ || 回数券情報パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiCoupon.zip ||
+ || 駅情報パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiStationInfo.zip ||
+ || 路線情報パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiRail.zip ||
+ || 範囲探索パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiRange.zip ||
+ || バージョン情報パーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiVersion.zip ||
+ || 拡張ツールパーツ || http://webui.ekispert.com/doc/files/html5/utf8/expGuiTools.zip ||
+
+[wiki:flash_html5 戻る]
