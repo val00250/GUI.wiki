@@ -1,2 +1,0 @@
-***
-_Val Laboratory_
