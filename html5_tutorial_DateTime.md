@@ -1,15 +1,15 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''日付入力'''
+ * **日付入力**
 
- 日付、および、時間を設定出来ます。
- なお、探索属性により、時間の入力が不要な場合があります。
+ 日付、および、時間を設定出来ます。<br>
+ なお、探索属性により、時間の入力が不要な場合があります。<br>
 
- ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiDateTime.js?key=keycode"></script>
-<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
-}}}
+ * **インクルード**
+
+`<script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8"></script>`
+`<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">`
+
 
  ''サンプルコード''
 {{{
