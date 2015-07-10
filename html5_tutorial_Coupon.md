@@ -7,7 +7,7 @@
 
  ''インクルード''
 
-	<script type="text/javascript" src="expGuiLandmark.js?key=keycode" charset="UTF-8"></script>
+		<script type="text/javascript" src="expGuiLandmark.js?key=keycode" charset="UTF-8"></script>
 
  ''サンプルコード''
 
