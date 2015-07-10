@@ -7,8 +7,8 @@
 
  ''インクルード''
 
-	<script type="text/javascript" src="expGuiRepayment.js?key=keycode" charset="UTF-8"></script>
-	<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiRepayment.css">
+		<script type="text/javascript" src="expGuiRepayment.js?key=keycode" charset="UTF-8"></script>
+		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiRepayment.css">
 
  ''サンプルコード''
 
