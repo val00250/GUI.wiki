@@ -1,16 +1,16 @@
-= WebAPI Document - GUIソリューション - プラクティス#1 =
+## WebAPI Document - GUIソリューション - プラクティス#1
 
-'''ブランクページを作成'''
+**ブランクページを作成**
 
 今回のプラクティスでは基本となるHTMLファイルの用意やGUIの設置を行います。
 
 1. ドキュメントページからGUI一式をダウンロードします。
 
- 今回利用するパーツは下記の通りです[[br]]
- 日付入力パーツ  http://webui.ekispert.com/doc/files/html5/expGuiDateTime.zip [[br]]
- 駅名入力パーツ  http://webui.ekispert.com/doc/files/html5/expGuiStation.zip [[br]]
- 探索条件パーツ  http://webui.ekispert.com/doc/files/html5/expGuiCondition.zip [[br]]
- 経路表示パーツ  http://webui.ekispert.com/doc/files/html5/expGuiCourse.zip [[br]]
+ 今回利用するパーツは下記の通りです<br>
+ 日付入力パーツ  http://webui.ekispert.com/doc/files/html5/expGuiDateTime.zip <br>
+ 駅名入力パーツ  http://webui.ekispert.com/doc/files/html5/expGuiStation.zip <br>
+ 探索条件パーツ  http://webui.ekispert.com/doc/files/html5/expGuiCondition.zip <br>
+ 経路表示パーツ  http://webui.ekispert.com/doc/files/html5/expGuiCourse.zip <br>
 
 2. ダウンロードした圧縮ファイルを展開し、Webサーバーへ設置します。
 
@@ -18,19 +18,15 @@
 
 3. ベースとなるブランクページを作成します。
 
-{{{
-<html>
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
-    <title>
-    Webサービスサンプル
-    </title>
-  </head>
-  <body>
-  </body>
-</html>
-}}}
+		<html>
+		  <head>
+		    <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
+		    <title>
+		    Webサービスサンプル
+		    </title>
+		  </head>
+		  <body>
+		  </body>
+		</html>
 
-[wiki:html5_demo_2 次のプラクティスへ]
-
-[wiki:html5_demo 戻る]
+ [日付入力パーツを追加](html5_demo_2)
