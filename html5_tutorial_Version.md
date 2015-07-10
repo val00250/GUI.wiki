@@ -6,7 +6,7 @@
 
  ''インクルード''
 
-	<script type="text/javascript" src="expGuiVersion.js?key=keycode" charset="UTF-8"></script>
+		<script type="text/javascript" src="expGuiVersion.js?key=keycode" charset="UTF-8"></script>
 
  ''利用例''
 
