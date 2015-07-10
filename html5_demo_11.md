@@ -16,7 +16,7 @@
 		// 定期券情報をセットする
 		searchWord += '&assignDetailRoute='+ document.getElementById("passRoute").value;
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>

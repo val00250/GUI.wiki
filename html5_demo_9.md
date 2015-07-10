@@ -20,7 +20,7 @@
 		//定期券の表示に変更
 		resultApp.search(searchWord,conditonApp.PRICE_TEIKI);
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>

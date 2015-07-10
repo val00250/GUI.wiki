@@ -21,7 +21,7 @@
 		目的地
 		<div id="station2" style="width:100%;"></div>
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>

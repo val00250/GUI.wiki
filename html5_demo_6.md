@@ -25,7 +25,7 @@
 
 		<div id="result"></div>
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>

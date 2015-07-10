@@ -25,7 +25,7 @@
 
 	<div id="condition"></div>
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>

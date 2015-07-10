@@ -34,7 +34,7 @@
 
 		<body onLoad="Javascript:init();">
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>

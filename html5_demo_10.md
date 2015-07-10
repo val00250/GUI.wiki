@@ -28,7 +28,7 @@
 		//定期券の表示に変更
 		定期区間：<input type="text" id="passRoute" size="80">
 
-** サンプル **
+**サンプル**
 
 		<html>
 		  <head>
