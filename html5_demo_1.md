@@ -8,10 +8,10 @@
 
  今回利用するパーツは下記の通りです<br>
 
- * [日付入力パーツ](../../tree/master/expGuiDateTime)
- * [駅名入力パーツ](../../tree/master/expGuiStation)
- * [探索条件パーツ](../../tree/master/expGuiCondition)
- * [経路表示パーツ](../../tree/master/expGuiCourse)
+ * 日付入力パーツ
+ * 駅名入力パーツ
+ * 探索条件パーツ
+ * 経路表示パーツ
 
 2. ダウンロードした圧縮ファイルを展開し、Webサーバーへ設置します。
 
