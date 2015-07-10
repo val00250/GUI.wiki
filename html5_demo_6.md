@@ -8,7 +8,7 @@
 1. 経路表示パーツをインクルードします。
 
 		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
-		<script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8" charset="UTF-8"></script>
+		<script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8"></script>
 
  ※keycodeにはご契約のアクセスキーを設定してください。
 

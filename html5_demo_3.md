@@ -7,7 +7,7 @@
 1. 駅名入力パーツをインクルードします。
 
 		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStation.css">
-		<script type="text/javascript" src="expGuiStation.js?key=keycode" charset="UTF-8" charset="UTF-8"></script>
+		<script type="text/javascript" src="expGuiStation.js?key=keycode" charset="UTF-8"></script>
 
  ※keycodeにはご契約のアクセスキーを設定してください。
 
