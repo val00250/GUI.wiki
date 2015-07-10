@@ -1,16 +1,16 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''拡張ツールパーツ'''
+ * **拡張ツールパーツ**
 
  探索結果のJSONとXMLを相互変換します
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiTools.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiTools.js?key=keycode" charset="UTF-8"></script>
+
 
  ''利用例''
-{{{
+
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -104,6 +104,5 @@ function result(isSuccess){
 </table>
 </body>
 </html>
-}}}
 
-[wiki:flash_html5 戻る]
+

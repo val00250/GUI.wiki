@@ -1,6 +1,6 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''区間時刻表'''
+ * **区間時刻表**
 
  2区間の時刻表を表示します。
  空路、および、海路の場合は区間名を指定します。
@@ -9,13 +9,13 @@
  なお、空路、および、海路の場合は方向の指定も必要です。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode"></script>
+
+<script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode" charset="UTF-8"></script>
 <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiSectionTimeTable.css">
-}}}
+
 
  ''サンプルコード1''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -23,7 +23,7 @@
     Webサービスサンプル
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiSectionTimeTable.css">
-    <script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode">
+    <script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -52,10 +52,10 @@ function resultSectionTimeTable(isSuccess){
     </div>
   </body>
 </html>
-}}}
+
 
  ''サンプルコード2''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -64,9 +64,9 @@ function resultSectionTimeTable(isSuccess){
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiSectionTimeTable.css">
-    <script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode">
+    <script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode" charset="UTF-8">
     </script>
-    <script type="text/javascript" src="expGuiCourse.js?key=keycode">
+    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -124,7 +124,7 @@ function resultTimeTable(isSuccess){
     </div>
   </body>
 </html>
-}}}
+
 
  ''画面サンプル(PC)''[[br]]
  [[Image(http://172.17.11.95/exp/doc/img/section_p1.png,width=500)]][[br]]
@@ -140,4 +140,4 @@ function resultTimeTable(isSuccess){
  [[Image(http://172.17.11.95/exp/doc/img/section_t1.png,width=600)]][[br]]
  [[Image(http://172.17.11.95/exp/doc/img/section_t2.png,width=600)]][[br]]
 
-[wiki:flash_html5 戻る]
+

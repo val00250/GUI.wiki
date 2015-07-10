@@ -1,24 +1,24 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''路線情報'''
+ * **路線情報**
 
  駅すぱあとに収録されている会社、路線、駅名の一覧を取得します。
  路線名から停車駅一覧を取得することも可能です。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiRail.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiRail.js?key=keycode" charset="UTF-8"></script>
+
 
  ''利用例''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
     <title>
     Webサービスサンプル
     </title>
-    <script type="text/javascript" src="expGuiRail.js?key=keycode">
+    <script type="text/javascript" src="expGuiRail.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -82,4 +82,4 @@ function setStationList(isSuccess){
   <body onLoad="Javascript:init();">
   </body>
 </html>
-}}}
+

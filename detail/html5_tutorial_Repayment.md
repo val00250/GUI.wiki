@@ -1,18 +1,18 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''定期払戻計算'''
+ * **定期払戻計算**
 
  定期券の払戻金額が計算出来ます。
  なお、区間ごとに定期券の分割や、経路変更による旬割払戻し等の設定が行えます。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiRepayment.js?key=keycode"></script>
+
+<script type="text/javascript" src="expGuiRepayment.js?key=keycode" charset="UTF-8"></script>
 <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiRepayment.css">
-}}}
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -20,9 +20,9 @@
     Webサービスサンプル
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiRepayment.css">
-    <script type="text/javascript" src="expGuiRepayment.js?key=keycode">
+    <script type="text/javascript" src="expGuiRepayment.js?key=keycode" charset="UTF-8">
     </script>
-    <script type="text/javascript" src="expGuiCourse.js?key=keycode">
+    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -89,7 +89,7 @@ function calc(serializeData){
     </div>
   </body>
 </html>
-}}}
+
 
  ''画面サンプル(PC)''[[br]]
  [[Image(http://172.17.11.95/exp/doc/img/repay_p1.png,width=400)]][[br]]
@@ -104,4 +104,4 @@ function calc(serializeData){
  [[Image(http://172.17.11.95/exp/doc/img/repay_t2.png,width=500)]][[br]]
  [[Image(http://172.17.11.95/exp/doc/img/repay_t3.png,width=500)]][[br]]
 
-[wiki:flash_html5 戻る]
+

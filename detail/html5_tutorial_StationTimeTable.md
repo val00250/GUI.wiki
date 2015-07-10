@@ -1,6 +1,6 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''駅時刻表'''
+ * **駅時刻表**
 
  1.駅名から路線名一覧を取得します。
  また、駅名と路線名から駅の時刻表を表示します。
@@ -10,13 +10,13 @@
  路線名から停車駅一覧を取得することも可能です。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode"></script>
+
+<script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode" charset="UTF-8"></script>
 <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStationTimeTable.css">
-}}}
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -24,7 +24,7 @@
     Webサービスサンプル
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStationTimeTable.css">
-    <script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode">
+    <script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -67,7 +67,7 @@ function resultTimeTable(isSuccess){
     </div>
   </body>
 </html>
-}}}
+
 
  ''画面サンプル(PC)''[[br]]
  [[Image(http://172.17.11.95/exp/doc/img/timeTable_p1.png,width=600)]][[br]]

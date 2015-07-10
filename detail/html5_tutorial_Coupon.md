@@ -1,24 +1,24 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''回数券情報'''
+ * **回数券情報**
 
  駅すぱあとの保持する回数券の一覧や回数券の詳細情報を取得します。
  取得した回数券情報は探索に利用でき、回数券を利用した場合の運賃計算にも利用可能です。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiLandmark.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiLandmark.js?key=keycode" charset="UTF-8"></script>
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
     <title>
     Webサービスサンプル
     </title>
-    <script type="text/javascript" src="expGuiCoupon.js?key=keycode">
+    <script type="text/javascript" src="expGuiCoupon.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -86,6 +86,6 @@ function viewCoupon(couponName){
   <body onLoad="Javascript:init();">
   </body>
 </html>
-}}}
 
-[wiki:flash_html5 戻る]
+
+

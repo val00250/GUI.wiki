@@ -1,25 +1,25 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''範囲探索'''
+ * **範囲探索**
 
  指定した駅から指定の所要時間以内で移動できる駅リストを取得します。
  なお、移動時間は最小10～最大200分の間で指定します。
  また、所要時間は平均の移動時間となります。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiRange.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiRange.js?key=keycode" charset="UTF-8"></script>
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
     <title>
     Webサービスサンプル
     </title>
-    <script type="text/javascript" src="expGuiRange.js?key=keycode">
+    <script type="text/javascript" src="expGuiRange.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -50,6 +50,6 @@ function setStationList(isSuccess){
   <body onLoad="Javascript:init();">
   </body>
 </html>
-}}}
 
-[wiki:flash_html5 戻る]
+
+

@@ -1,18 +1,18 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''探索条件'''
+ * **探索条件**
 
  探索条件を指定することが出来ます。
  また、管理者によりデフォルト値の変更も可能です。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiCondition.js?key=keycode"></script>
+
+<script type="text/javascript" src="expGuiCondition.js?key=keycode" charset="UTF-8"></script>
 <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCondition.css">
-}}}
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -20,7 +20,7 @@
     Webサービスサンプル
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCondition.css">
-    <script type="text/javascript" src="expGuiCondition.js?key=keycode">
+    <script type="text/javascript" src="expGuiCondition.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -41,7 +41,7 @@ function init(){
     </div>
   </body>
 </html>
-}}}
+
 
  ''画面サンプル(PC)''[[br]]
  [[Image(http://172.17.11.95/exp/doc/img/condition_p1.png,width=300)]][[br]]
@@ -56,4 +56,4 @@ function init(){
  [[Image(http://172.17.11.95/exp/doc/img/condition_t1.png,width=600)]][[br]]
  [[Image(http://172.17.11.95/exp/doc/img/condition_t2.png,width=600)]][[br]]
 
-[wiki:flash_html5 戻る]
+

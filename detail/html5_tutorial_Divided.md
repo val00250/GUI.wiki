@@ -1,24 +1,24 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''分割計算'''
+ * **分割計算**
 
  定期代、および、運賃の分割金額が計算出来ます。 
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiDivided.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiDivided.js?key=keycode" charset="UTF-8"></script>
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
     <title>
     Webサービスサンプル
     </title>
-    <script type="text/javascript" src="expGuiDivided.js?key=keycode">
-    <script type="text/javascript" src="expGuiCourse.js?key=keycode"></script>
+    <script type="text/javascript" src="expGuiDivided.js?key=keycode" charset="UTF-8">
+    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8"></script>
     </script>
     <script type="text/javascript">
       <!--
@@ -70,6 +70,6 @@ function setResultTeiki(isSuccess){
     </div>
   </body>
 </html>
-}}}
 
-[wiki:flash_html5 戻る]
+
+

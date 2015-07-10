@@ -1,20 +1,20 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''路線図'''
+ * **路線図**
 
  路線図の表示、および、選択した駅名の取得等が出来ます。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiMap.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiMap.js?key=keycode" charset="UTF-8"></script>
+
 
  ''利用例''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
-    <script type="text/javascript" src="expGuiMap.js?key=keycode">
+    <script type="text/javascript" src="expGuiMap.js?key=keycode" charset="UTF-8">
     </script>
     <title>
     Webサービスサンプル
@@ -38,9 +38,9 @@ mapApp.dispMap("tokyo");
     </script>
   </body>
 </html>
-}}}
+
 
  ''画面サンプル''[[br]]
  [[Image(http://172.17.11.95/exp/doc/img/map_1.png,width=500)]][[br]]
 
-[wiki:flash_html5 戻る]
+

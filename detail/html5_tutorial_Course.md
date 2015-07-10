@@ -1,19 +1,19 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''経路表示'''
+ * **経路表示**
 
  平均経路探索、ダイヤ探索を行い、経路を表示します。
  経路はタブにて切り替えが可能で、最大20件の経路表示が行えます。
  なお、表示する金額を片道・往復・定期券から選択でき、定期券の控除も行えます。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiCourse.js?key=keycode"></script>
+
+<script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8"></script>
 <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
-}}}
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -21,7 +21,7 @@
     Webサービスサンプル
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
-    <script type="text/javascript" src="expGuiCourse.js?key=keycode">
+    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -64,7 +64,7 @@ function result(isSuccess){
     </div>
   </body>
 </html>
-}}}
+
 
  ''画面サンプル(PC)''[[br]]
  [[Image(http://172.17.11.95/exp/doc/img/result_p1.png,width=600)]][[br]]
@@ -84,4 +84,4 @@ function result(isSuccess){
  [[Image(http://172.17.11.95/exp/doc/img/result_t1.png,width=600)]][[br]]
  [[Image(http://172.17.11.95/exp/doc/img/result_t2.png,width=600)]][[br]]
 
-[wiki:flash_html5 戻る]
+

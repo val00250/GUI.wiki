@@ -1,18 +1,18 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''ランドマーク'''
+ * **ランドマーク**
 
  地点に最寄り駅を設定し、ランドマークとして探索に利用できるようにします。
  最寄り駅は5つまで設定可能です。[[br]]
  ※最寄り駅の重複は不可
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiLandmark.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiLandmark.js?key=keycode" charset="UTF-8"></script>
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -20,9 +20,9 @@
     Webサービスサンプル
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
-    <script type="text/javascript" src="expGuiLandmark.js?key=keycode">
+    <script type="text/javascript" src="expGuiLandmark.js?key=keycode" charset="UTF-8">
     </script>
-    <script type="text/javascript" src="expGuiCourse.js?key=keycode">
+    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -111,6 +111,6 @@ function setResult(isSuccess){
     </div>
   </body>
 </html>
-}}}
 
-[wiki:flash_html5 戻る]
+
+

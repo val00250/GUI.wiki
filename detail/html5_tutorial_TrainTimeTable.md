@@ -1,19 +1,19 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''列車時刻表'''
+ * **列車時刻表**
 
  列車の停車駅、および、発時間の一覧を表示します。
  なお、駅によっては着時間も表示されます。
  また、時刻表のlineCodeが必要です。
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiTrainTimeTable.js?key=keycode"></script>
+
+<script type="text/javascript" src="expGuiTrainTimeTable.js?key=keycode" charset="UTF-8"></script>
 <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiTrainTimeTable.css">
-}}}
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
@@ -22,9 +22,9 @@
     </title>
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiTrainTimeTable.css">
     <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStationTimeTable.css">
-    <script type="text/javascript" src="expGuiTrainTimeTable.js?key=keycode">
+    <script type="text/javascript" src="expGuiTrainTimeTable.js?key=keycode" charset="UTF-8">
     </script>
-    <script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode">
+    <script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -68,6 +68,6 @@ function viewTrainTimeTable(lineCode){
     </div>
   </body>
 </html>
-}}}
 
-[wiki:flash_html5 戻る]
+
+

@@ -1,6 +1,6 @@
-= WebAPI Document - GUIソリューション - チュートリアル =
+# WebAPI Document - GUIソリューション - チュートリアル
 
- * '''駅情報'''
+ * **駅情報**
 
  駅情報パーツでは下記が行えます。[[br]]
  ・駅すぱあとで利用している駅コードを指定して駅情報を取得[[br]]
@@ -11,19 +11,19 @@
  ・駅の付加情報（乗り入れ路線,最寄路線,福祉設備,出口）を取得[[br]]
 
  ''インクルード''
-{{{
-<script type="text/javascript" src="expGuiStationInfo.js?key=keycode"></script>
-}}}
+
+<script type="text/javascript" src="expGuiStationInfo.js?key=keycode" charset="UTF-8"></script>
+
 
  ''サンプルコード''
-{{{
+
 <html>
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
     <title>
     Webサービスサンプル
     </title>
-    <script type="text/javascript" src="expGuiStationInfo.js?key=keycode">
+    <script type="text/javascript" src="expGuiStationInfo.js?key=keycode" charset="UTF-8">
     </script>
     <script type="text/javascript">
       <!--
@@ -80,4 +80,3 @@ function setStationInfo(isSuccess){
   <body onLoad="Javascript:init();">
   </body>
 </html>
-}}}
