@@ -7,10 +7,11 @@
 1. ドキュメントページからGUI一式をダウンロードします。
 
  今回利用するパーツは下記の通りです<br>
- 日付入力パーツ  http://webui.ekispert.com/doc/files/html5/expGuiDateTime.zip <br>
- 駅名入力パーツ  http://webui.ekispert.com/doc/files/html5/expGuiStation.zip <br>
- 探索条件パーツ  http://webui.ekispert.com/doc/files/html5/expGuiCondition.zip <br>
- 経路表示パーツ  http://webui.ekispert.com/doc/files/html5/expGuiCourse.zip <br>
+
+ * [日付入力パーツ](../../tree/master/expGuiDateTime)
+ * [駅名入力パーツ](../../tree/master/expGuiStation)
+ * [探索条件パーツ](../../tree/master/expGuiCondition)
+ * [経路表示パーツ](../../tree/master/expGuiCourse)
 
 2. ダウンロードした圧縮ファイルを展開し、Webサーバーへ設置します。
 
@@ -29,4 +30,4 @@
 		  </body>
 		</html>
 
- [日付入力パーツを追加](html5_demo_2)
+[次のプラクティスへ](html5_demo_2)
