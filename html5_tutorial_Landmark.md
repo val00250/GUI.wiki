@@ -18,7 +18,7 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expGuiCourse.css">
 		    <script type="text/javascript" src="expGuiLandmark.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8">

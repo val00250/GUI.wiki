@@ -30,8 +30,8 @@
 	    Webサービスサンプル
 	    </title>
 	    <!-- ヘッダ部分 -->
-	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
-	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStation.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expGuiDateTime.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expGuiStation.css">
 	    <script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8"></script>
 	    <script type="text/javascript" src="expGuiStation.js?key=keycode" charset="UTF-8"></script>
 	    <!-- 初期化スクリプト部分 -->

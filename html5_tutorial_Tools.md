@@ -22,7 +22,7 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expGuiCourse.css">
 		    <link class="css" rel="stylesheet" type="text/css" href="sample.css">
 		    <script type="text/javascript" src="expGuiTools.js?key=LNdfABNrpfpHN6pH">
 		    </script>

@@ -12,7 +12,7 @@
  ''インクルード''
 
 		<script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode" charset="UTF-8"></script>
-		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStationTimeTable.css">
+		<link class="css" rel="stylesheet" type="text/css" href="expGuiStationTimeTable.css">
 
  ''サンプルコード''
 
@@ -22,7 +22,7 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStationTimeTable.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expGuiStationTimeTable.css">
 		    <script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript">
