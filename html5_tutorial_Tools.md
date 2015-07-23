@@ -66,15 +66,15 @@
 		    </script>
 		  </head>
 		  <body onLoad="Javascript:init();">
-		    <table class="sample">
+		    <table>
 		      <tr>
 		        <td>
-		          <input class="sample_btn" type="button" value="経路を取得" onClick="Javascript:search();">
+		          <input type="button" value="経路を取得" onClick="Javascript:search();">
 		          <br>
 		        </td>
 		      </tr>
 		      <tr>
-		        <td class="sample_title">
+		        <td>
 		          探索結果：変換前のJSONデータ
 		        </td>
 		      </tr>
@@ -85,7 +85,7 @@
 		        </td>
 		      </tr>
 		      <tr>
-		        <td class="sample_title">
+		        <td>
 		          探索結果：変換後のXMLデータ
 		        </td>
 		      </tr>
@@ -97,7 +97,7 @@
 		      </tr>
 		    </table>
 		    <!-- 経路表示パーツ -->
-		    <table class="sample">
+		    <table>
 		      <tr>
 		        <td>
 		          <div id="result">
