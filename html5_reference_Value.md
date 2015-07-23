@@ -178,3 +178,11 @@
  | TDFK_MIYAZAKI  | 宮崎県 |
  | TDFK_KAGOSHIMA  | 鹿児島県 |
  | TDFK_OKINAWA  | 沖縄県 |
+
+ * **端末種別**
+
+ | 識別子 | 説明 |
+ | ------ | ---- |
+ | AGENT_PC | PC向けのデザインに変更します |
+ | AGENT_PHONE | スマートフォン向けのデザインに変更します |
+ | AGENT_TABLET | タブレット向けのデザインに変更します |
