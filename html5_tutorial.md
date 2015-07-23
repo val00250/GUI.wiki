@@ -22,6 +22,7 @@
  ・区間時刻表パーツ<br>
  ・列車時刻表パーツ<br> 
  ・定期払戻計算パーツ<br>
+ ・路線図パーツ<br>
 
  `<link class="css" rel="stylesheet" type="text/css" href="expCss/コンポーネント名.css">`
 
