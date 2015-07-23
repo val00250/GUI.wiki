@@ -14,12 +14,12 @@
  | ---- | ------ | ---- |
  | dispCondition() | なし | 探索条件パーツを表示します |
  | dispConditionSimple() | なし | 簡易的な探索条件パーツを表示します |
- | getPriceType() | 定数:運賃種別 | 設定した運賃種別を取得します |
+ | getPriceType() | [定数](html5_reference_Value):運賃種別 | 設定した運賃種別を取得します |
  | getConditionDetail() | string | 設定した詳細探索条件データを取得します |
  | getAnswerCount() | int | 設定した運賃種別を取得します |
- | getSortType() | 定数:ソート種別 | 設定したソート種別を取得します |
- | setCondition(定数:探索条件, value) | なし | 指定した探索条件に変更します |
- | setCondition(answerCount, 定数:ソート種別, 定数:運賃種別, condition) | なし | 指定した探索条件に変更します |
+ | getSortType() | [定数](html5_reference_Value):ソート種別 | 設定したソート種別を取得します |
+ | setCondition([定数](html5_reference_Value):探索条件, value) | なし | 指定した探索条件に変更します |
+ | setCondition(answerCount, [定数](html5_reference_Value):ソート種別, [定数](html5_reference_Value):運賃種別, condition) | なし | 指定した探索条件に変更します |
  | resetCondition() | なし | 探索条件を初期値に戻します |
  | setConfigure(name, value) |  なし | 環境設定変更を行います |
 
@@ -28,8 +28,8 @@
  | 書式 | 引数 | 説明 |
  | ---- | ---- | ---- |
  | CONDITON_ANSWERCOUNT | 最大20 (デフォルトは5) | 最大回答数 |
- | CONDITON_SORTTYPE | 定数:ソート種別 (デフォルトは駅すぱあと探索順) | ソート種別 |
- | CONDITON_PRICETYPE | 定数:運賃種別 (デフォルトは片道) | 運賃種別 |
+ | CONDITON_SORTTYPE | [定数](html5_reference_Value):ソート種別 (デフォルトは駅すぱあと探索順) | ソート種別 |
+ | CONDITON_PRICETYPE | [定数](html5_reference_Value):運賃種別 (デフォルトは片道) | 運賃種別 |
  | CONDITON_PLANE | 気軽に利用:light, 普通に利用:normal, 極力利用しない:bit, 利用しない:never (デフォルトはnormal) | 飛行機 |
  | CONDITON_SHINKANSEN | 利用する:normal, 利用しない:never (デフォルトはnormal) | 新幹線 |
  | CONDITON_SHINKANSENNOZOMI | 利用する:normal, 利用しない:never (デフォルトはnormal) | 新幹線のぞみ |
@@ -98,7 +98,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。

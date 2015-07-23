@@ -12,9 +12,9 @@
 
  | 書式 | 戻り値 | 解説 |
  | ---- | ------ | ---- |
- | dispPlaneTimetable(lineName, 定数:方向 [, date [, listener ]] ) | なし | 路線名と方向から航空時刻表を表示します |
+ | dispPlaneTimetable(lineName, [定数](html5_reference_Value):方向 [, date [, listener ]] ) | なし | 路線名と方向から航空時刻表を表示します |
  | dispBusTimetable(from, to [, date [, listener ]] ) | なし | バス停の出発地と目的地を指定し、バスの区間時刻表を表示します |
- | dispShipTimetable(lineName, 定数:方向 [, date [, listener ]] ) | なし | 路線名と方向から海路の時刻表を表示します |
+ | dispShipTimetable(lineName, [定数](html5_reference_Value):方向 [, date [, listener ]] ) | なし | 路線名と方向から海路の時刻表を表示します |
  | dispRailTimetable(serializeData, sectionIndex [, listener ] ) | なし | 探索結果を利用して区間時刻表を表示します |
  | getLineObject(code) | object | 区間インデックスを指定し、区間オブジェクトを取得します |
  | setConfigure(name, value) | なし | 環境設定変更を行います |
@@ -51,7 +51,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。

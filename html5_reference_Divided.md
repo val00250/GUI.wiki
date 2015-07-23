@@ -14,7 +14,7 @@
  | ---- | ------ | ---- |
  | searchTeikiDivided(string [, listener ]) | なし | シリアライズデータを指定し、定期代の分割計算金額を取得します |
  | searchFareDivided(string [, listener ]) | なし | シリアライズデータを指定し、運賃の分割計算金額を取得します |
- | getPrice(定数:金額種別) | int | 分割計算金額を取得します |
+ | getPrice([定数](html5_reference_Value):金額種別) | int | 分割計算金額を取得します |
  | getDividedCount() | int | 分割計算区間数を取得します |
  | getDividedObject(int) | object | 区間番号を指定し、分割計算金額オブジェクトを取得します |
  | getPointObject(name) | object | 停車駅を指定し、地点オブジェクトを取得します |
@@ -47,7 +47,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。

@@ -13,7 +13,7 @@
  | 書式 | 戻り値 | 解説 |
  | ---- | ------ | ---- |
  | dispCourse() | なし | 経路表示パーツを表示します |
- | search(string [, 定数:運賃種別 [, listener ]]) | なし | 探索文字列で経路探索を行います |
+ | search(string [, [定数](html5_reference_Value):運賃種別 [, listener ]]) | なし | 探索文字列で経路探索を行います |
  | search(searchInterface [, listener ]) | なし | 探索オブジェクトで経路探索を行います |
  | changeCourse(no [, listener ]) | なし | 指定した探索結果に変更します |
  | getSerializeData() | string | 表示されている経路のシリアライズデータを取得します |
@@ -27,7 +27,7 @@
  | getResultString() | string | 表示されている経路のJSONデータを取得します |
  | getResultStringAll() | string | 全経路のJSONデータを取得します |
  | setResult(JSON) | なし | 指定したJSONデータを経路に展開します |
- | setSerializeData(string [, 定数:運賃種別 [, listener ]]) | なし | シリアライズデータを経路に復元します |
+ | setSerializeData(string [, [定数](html5_reference_Value):運賃種別 [, listener ]]) | なし | シリアライズデータを経路に復元します |
  | getDepartureDate() | string | 表示されている経路の出発日時を取得します |
  | getArrivalDate() | string | 表示されている経路の到着日時を取得します |
  | getPointList() | string | 利用地点リストを取得します |
@@ -35,12 +35,12 @@
  | getLineList() | string | 利用区間リストを取得します |
  | getLineObject(int) | object | 区間番号を指定し、区間オブジェクトを取得します |
  | getResultCount() | int | 表示された探索結果数を取得します |
- | getPrice(定数:運賃種別) | int | 金額を取得します
- | getFarePrice(定数:運賃種別) | int | 運賃を取得します |
- | getChargePrice(定数:運賃種別) | int | 特急券等の特別料金を取得します |
- | getTeikiPrice(定数:定期券種別) | int | 定期代を取得します |
- | checkBestCourse(定数:ソート種別) | boolean | 表示された経路が最良であるかを返します |
- | checkWithTeiki(定数:定期券種別) | boolean | 表示された経路で定期控除が行われているかを返します |
+ | getPrice([定数](html5_reference_Value):運賃種別) | int | 金額を取得します
+ | getFarePrice([定数](html5_reference_Value):運賃種別) | int | 運賃を取得します |
+ | getChargePrice([定数](html5_reference_Value):運賃種別) | int | 特急券等の特別料金を取得します |
+ | getTeikiPrice([定数](html5_reference_Value):定期券種別) | int | 定期代を取得します |
+ | checkBestCourse([定数](html5_reference_Value):ソート種別) | boolean | 表示された経路が最良であるかを返します |
+ | checkWithTeiki([定数](html5_reference_Value):定期券種別) | boolean | 表示された経路で定期控除が行われているかを返します |
  | createSearchInterface() | object | 探索オブジェクトを作成します |
  | courseEdit(string [, listener ]) | なし | 表示されている経路の入れ替えを行います |
  | menu(string, listener [, mask]) | object | メニューオブジェクトを作成します |
@@ -162,7 +162,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。

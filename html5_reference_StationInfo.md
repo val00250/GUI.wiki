@@ -19,8 +19,8 @@
  | getStationList() | string | 駅名一覧をカンマ区切りで取得します  |
  | getPointObject(stationName) | object | 停車駅を指定し、地点オブジェクトを取得します |
  | getStationInfo(name [, listener ]) | なし | 指定した駅の付加情報を取得します |
- | getInformationList(定数:情報種別) | string | 付加情報を取得します |
- | getInformationObject(name, 定数:情報種別) | object | 付加情報オブジェクトを取得します |
+ | getInformationList([定数](html5_reference_Value):情報種別) | string | 付加情報を取得します |
+ | getInformationObject(name, [定数](html5_reference_Value):情報種別) | object | 付加情報オブジェクトを取得します |
  | setConfigure(name, value) |  なし | 環境設定変更を行います |
 
  * **地点オブジェクト**
@@ -68,7 +68,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。

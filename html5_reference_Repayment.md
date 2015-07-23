@@ -34,7 +34,7 @@
  | getBuyDate() | 定期購入日設定値取得 |
  | setRepaymentDate(int) | 払い戻し日(YYYYMMDD)設定 |
  | getRepaymentDate() | 払い戻し日設定値取得 |
- | setValidityPeriod(定数:定期券種別) | 定期券有効期間の設定 |
+ | setValidityPeriod([定数](html5_reference_Value):定期券種別) | 定期券有効期間の設定 |
  | getValidityPeriod() | 払い戻し日設定値取得 |
  | setChangeSection(boolean) | 払い戻しの際、区間変更計算式適用の設定 |
  | getChangeSection() | 区間変更計算式適用の設定値取得 |
@@ -75,7 +75,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。

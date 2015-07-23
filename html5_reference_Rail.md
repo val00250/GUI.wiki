@@ -16,10 +16,10 @@
  | getCorporationList() | string | 会社名一覧をカンマ区切りで取得します  |
  | searchRail(corporationName [, listener ]) | なし | 会社名で路線名を検索します |
  | getRailList() | string | 路線名一覧をカンマ区切りで取得します  |
- | searchStation(railName, 定数:方向 [, listener ]) | なし | 路線名と方向で停車駅を検索します |
+ | searchStation(railName, [定数](html5_reference_Value):方向 [, listener ]) | なし | 路線名と方向で停車駅を検索します |
  | getStationList() | string | 停車駅一覧をカンマ区切りで取得します  |
  | getPointObject(name) | object | 停車駅を指定し、地点オブジェクトを取得します |
- | getDirection() | 定数:方向 | 検索済みの停車駅一覧の方向を取得します |
+ | getDirection() | [定数](html5_reference_Value):方向 | 検索済みの停車駅一覧の方向を取得します |
  | setConfigure(name, value) |  なし | 環境設定変更を行います |
 
  * **地点オブジェクト**
@@ -57,7 +57,7 @@
  | パラメータ名 | 引数 | 説明 |
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
- | agent | 定数:端末種別 | 指定した端末種別向けのデザインに変更します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
  | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
 
  ※端末種別の指定は指定した端末以外を制限するものではありません。
