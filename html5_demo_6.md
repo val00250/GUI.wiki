@@ -7,7 +7,7 @@
 
 1. 経路表示パーツをインクルードします。
 
-		<link class="css" rel="stylesheet" type="text/css" href="expGuiCourse.css">
+		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
 		<script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8"></script>
 
  ※keycodeにはご契約のアクセスキーを設定してください。
@@ -34,10 +34,10 @@
 	    Webサービスサンプル
 	    </title>
 	    <!-- ヘッダ部分 -->
-	    <link class="css" rel="stylesheet" type="text/css" href="expGuiDateTime.css">
-	    <link class="css" rel="stylesheet" type="text/css" href="expGuiStation.css">
-	    <link class="css" rel="stylesheet" type="text/css" href="expGuiCondition.css">
-	    <link class="css" rel="stylesheet" type="text/css" href="expGuiCourse.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStation.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCondition.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
 	    <script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8"></script>
 	    <script type="text/javascript" src="expGuiStation.js?key=keycode" charset="UTF-8"></script>
 	    <script type="text/javascript" src="expGuiCondition.js?key=keycode" charset="UTF-8"></script>

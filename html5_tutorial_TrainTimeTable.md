@@ -9,7 +9,7 @@
  ''インクルード''
 
 		<script type="text/javascript" src="expGuiTrainTimeTable.js?key=keycode" charset="UTF-8"></script>
-		<link class="css" rel="stylesheet" type="text/css" href="expGuiTrainTimeTable.css">
+		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiTrainTimeTable.css">
 
  ''サンプルコード''
 
@@ -19,8 +19,8 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiTrainTimeTable.css">
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiStationTimeTable.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiTrainTimeTable.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStationTimeTable.css">
 		    <script type="text/javascript" src="expGuiTrainTimeTable.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript" src="expGuiStationTimeTable.js?key=keycode" charset="UTF-8">

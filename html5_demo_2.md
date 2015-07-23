@@ -6,7 +6,7 @@
 
 1. 日付入力パーツをインクルードします。
 
-		<link class="css" rel="stylesheet" type="text/css" href="expGuiDateTime.css">
+		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
 		<script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8"></script>
 
  ※keycodeにはご契約のアクセスキーを設定してください。
@@ -43,7 +43,7 @@
 	    Webサービスサンプル
 	    </title>
 	    <!-- ヘッダ部分 -->
-	    <link class="css" rel="stylesheet" type="text/css" href="expGuiDateTime.css">
+	    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
 	    <script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8"></script>
 	    <!-- 初期化スクリプト部分 -->
 	    <script type="text/javascript">

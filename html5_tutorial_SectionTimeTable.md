@@ -11,7 +11,7 @@
  ''インクルード''
 
 		<script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode" charset="UTF-8"></script>
-		<link class="css" rel="stylesheet" type="text/css" href="expGuiSectionTimeTable.css">
+		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiSectionTimeTable.css">
 
  ''サンプルコード1''
 
@@ -21,7 +21,7 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiSectionTimeTable.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiSectionTimeTable.css">
 		    <script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript">
@@ -61,8 +61,8 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiCourse.css">
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiSectionTimeTable.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiSectionTimeTable.css">
 		    <script type="text/javascript" src="expGuiSectionTimeTable.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript" src="expGuiCourse.js?key=keycode" charset="UTF-8">

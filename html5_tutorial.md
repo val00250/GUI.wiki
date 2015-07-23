@@ -23,7 +23,7 @@
  ・列車時刻表パーツ<br> 
  ・定期払戻計算パーツ<br>
 
- `<link class="css" rel="stylesheet" type="text/css" href="コンポーネント名.css">`
+ `<link class="css" rel="stylesheet" type="text/css" href="expCss/コンポーネント名.css">`
 
  * **UTF-8以外のエンコードの場合**
 

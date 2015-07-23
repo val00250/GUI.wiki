@@ -8,7 +8,7 @@
  * **インクルード**
 
 		<script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8"></script>
-		<link class="css" rel="stylesheet" type="text/css" href="expGuiDateTime.css">
+		<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
 
  * **サンプルコード**
 
@@ -18,7 +18,7 @@
 		    <title>
 		    Webサービスサンプル
 	    	</title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiDateTime.css">
+		    <link class="css" rel="stylesheet" type="text/css" hrefexpCss/expGuiDateTime.css">
 		    <script type="text/javascript" src="expGuiDateTime.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript">

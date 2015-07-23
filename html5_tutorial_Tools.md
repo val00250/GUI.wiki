@@ -13,13 +13,22 @@
 		<html>
 		  <head>
 		    <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
+		    <meta http-equiv="Pragma" content="no-cache">
+		    <meta http-equiv="Cache-Control" content="no-cache">
+		    <meta http-equiv="Expires" content="Thu, 01 Dec 1994 16:00:00 GMT">
+		    <meta name="viewport" content="width=320, initial-scale=1, maximum-scale=1, user-scalable=no" />
+		    <meta http-equiv="Content-Style-Type" content="text/css">
+		    <meta http-equiv="Content-Script-Type" content="text/javascript">
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="expGuiCourse.css">
-		    <script type="text/javascript" src="expGuiTools.js?key=keycode">
+		    <link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
+		    <link class="css" rel="stylesheet" type="text/css" href="sample.css">
+		    <script type="text/javascript" src="expGuiTools.js?key=LNdfABNrpfpHN6pH">
 		    </script>
-		    <script type="text/javascript" src="expGuiCourse/expGuiCourse.js?key=keycode">
+		    <script type="text/javascript" src="expGuiCourse/expGuiCourse.js?key=LNdfABNrpfpHN6pH">
+		    </script>
+		    <script type="text/javascript" src="json2.js">
 		    </script>
 		    <script type="text/javascript">
 		      <!--
@@ -66,15 +75,15 @@
 		    </script>
 		  </head>
 		  <body onLoad="Javascript:init();">
-		    <table>
+		    <table class="sample">
 		      <tr>
 		        <td>
-		          <input type="button" value="経路を取得" onClick="Javascript:search();">
+		          <input class="sample_btn" type="button" value="経路を取得" onClick="Javascript:search();">
 		          <br>
 		        </td>
 		      </tr>
 		      <tr>
-		        <td>
+		        <td class="sample_title">
 		          探索結果：変換前のJSONデータ
 		        </td>
 		      </tr>
@@ -85,7 +94,7 @@
 		        </td>
 		      </tr>
 		      <tr>
-		        <td>
+		        <td class="sample_title">
 		          探索結果：変換後のXMLデータ
 		        </td>
 		      </tr>
@@ -97,7 +106,7 @@
 		      </tr>
 		    </table>
 		    <!-- 経路表示パーツ -->
-		    <table>
+		    <table class="sample">
 		      <tr>
 		        <td>
 		          <div id="result">
