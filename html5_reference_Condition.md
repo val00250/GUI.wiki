@@ -61,6 +61,7 @@
 
  | 書式 | 引数 | 説明 |
  | ---- | ---- | ---- |
+ | simpleCondition | [定数](html5_reference_Value):探索条件 | 指定した探索条件をチェックボックスで指定できるようにします。<br>なお、複数指定する場合はコロン(:)区切りで記述してください。<br>また、指定できる条件は交通手段のみとなります。 |
  | CONDITON_ANSWERCOUNT | visible:表示/hidden:非表示 | 最大回答数 |
  | CONDITON_SORTTYPE | visible:表示/hidden:非表示 | ソート種別 |
  | CONDITON_PRICETYPE | visible:表示/hidden:非表示 | 運賃種別 |
