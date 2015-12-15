@@ -6,22 +6,26 @@
  探索条件の変更や定期区間の控除も可能です。  
  設定した定期区間はクッキーに保存されます。  
 
+## 動作確認
+
+ [基本的な探索の画面を見る](http://val00250.github.io/webui/sample/simple.html)
+
 ## 利用方法
+
+ * **HTML5サンプルコードのコピー**
+
+ 1. HTML5サンプルコードをGitHubからダウンロードします。
+ 1. 各パーツのjsファイル、expCssディレクトリ、expImagesディレクトリ一式をコピーします。※
+ 1. サンプルコード(sampleディレクトリ)の expSample.js と expSample.css をコピーします。
+
+ ※expCssディレクトリ、expImagesディレクトリはディレクトリ付きで全てコピーしてください。
 
  * **HTMLファイルの作成**
 
  1. 空のテキストファイルを作成します。
-
  1. 下記のHTMLサンプルコードを貼り付けます。
  1. _keycode_の部分に弊社発行のアクセスキー(認証キー)記述します。
  1. テキストファイルの文字コードにutf-8を指定し、_任意のファイル名_.htmlで保存します。
-
- * **Webサービス・HTML5サンプルコードのコピー**
-
- 1. HTML5サンプルコードをGitHubからダウンロードします。
-
- 1. 各パーツのjsファイル、expCssディレクトリ、expImagesディレクトリ一式をコピーします。
- 1. サンプルコード(sampleディレクトリ)の expSample.js と expSample.css をコピーします。
 
 ## HTMLサンプルコード
 
@@ -32,19 +36,19 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <title>Webサービスサンプル</title>
-<link class="css" rel="stylesheet" type="text/css" href="../expGuiDateTime/expCss/expGuiDateTime.css">
-<link class="css" rel="stylesheet" type="text/css" href="../expGuiStation/expCss/expGuiStation.css">
-<link class="css" rel="stylesheet" type="text/css" href="../expGuiCondition/expCss/expGuiCondition.css">
-<link class="css" rel="stylesheet" type="text/css" href="../expGuiCourse/expCss/expGuiCourse.css">
+<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiDateTime.css">
+<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiStation.css">
+<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCondition.css">
+<link class="css" rel="stylesheet" type="text/css" href="expCss/expGuiCourse.css">
 <link class="css" rel="stylesheet" type="text/css" href="expSample.css">
-<script type="text/javascript" src="../expGuiDateTime/expGuiDateTime.js" charset="UTF-8"></script>
-<script type="text/javascript" src="../expGuiCondition/expGuiCondition.js" charset="UTF-8"></script>
-<script type="text/javascript" src="../expGuiStation/expGuiStation.js" charset="UTF-8"></script>
-<script type="text/javascript" src="../expGuiCourse/expGuiCourse.js" charset="UTF-8"></script>
+<script type="text/javascript" src="expGuiDateTime.js" charset="UTF-8"></script>
+<script type="text/javascript" src="expGuiCondition.js" charset="UTF-8"></script>
+<script type="text/javascript" src="expGuiStation.js" charset="UTF-8"></script>
+<script type="text/javascript" src="expGuiCourse.js" charset="UTF-8"></script>
 <script type="text/javascript" src="expSample.js" charset="UTF-8"></script>
 <script type="text/javascript">
 <!--
-    var key = "wC4SR9ETBhBcJ3Bv";
+    var key = "keycode";
 // -->
 </script>
 </head>
@@ -82,7 +86,3 @@
 </body>
 </html>
 ```
-
- * **動作確認**
-
- [基本的な探索](http://val00250.github.io/webui/sample/simple.html)
