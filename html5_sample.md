@@ -15,17 +15,18 @@
 
 ## 経路探索利用
 
-1. [指定した経路をPOSTする](html5_sample_post)
-1. [経路を保存する](html5_sample_save)
-1. [保存した経路を表示する](html5_sample_restore)
+1. [指定した経路をPOSTする](html5_sample_result_post)
+1. [経路を保存する](html5_sample_result_save)
+1. [保存した経路を表示する](html5_sample_result_restore)
 
 ## 経路探索基本的なカスタマイズ
 
 1. [探索条件の初期表示を変更する](html5_sample_condition_set)
 1. [特定の探索条件を非表示にする](html5_sample_condition_hidden)
-1. [片道、往復、定期経路を切り替える](html5_sample_result_oneway)
 1. [経路のソート順を変更する](html5_sample_sort_type)
 1. [探索結果の最大回答数を20に固定する](html5_sample_answer_count)
+1. [経由地を指定する](html5_sample_add_station)
+1. [片道、往復、定期経路を切り替える](html5_sample_result_oneway)
 
 ## 経路探索精算向けカスタマイズ
 
@@ -36,11 +37,10 @@
 
 1. [経路のポップアップを切り替える](html5_sample_result_popup)
 1. [初期表示を経路一覧にする](html5_sample_result_list)
+1. [ICカードの運賃を利用する](html5_sample_iccard)
 1. [二区間定期を調べる](html5_sample_nikukan_teiki)
-1. [二区間定期を利用する](html5_sample_nikukan_teiki_use)
-1. [グリーン定期を調べる](html5_sample_green_teiki)
 
 ## 経路探索後の動作カスタマイズ
 
-1. [指定した定期券を利用する](html5_sample_teiki)
+1. [指定した定期券を利用する](html5_sample_teiki_use)
 1. [路線の運行会社を取得する](html5_sample_result_corp)
