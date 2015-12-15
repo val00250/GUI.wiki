@@ -82,3 +82,7 @@
 </body>
 </html>
 ```
+
+ * **動作確認**
+
+ [基本的な探索](http://val00250.github.io/webui/sample/simple.html)
