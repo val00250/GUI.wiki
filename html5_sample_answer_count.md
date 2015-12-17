@@ -52,6 +52,13 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+	function initCondition(){
+        // 回答数20で固定
+        conditonApp.setCondition(conditonApp.CONDITON_ANSWERCOUNT,20);
+        // 回答数の条件は表示させない
+        conditonApp.setConfigure(conditonApp.CONDITON_ANSWERCOUNT,"hidden");
+	}
 // -->
 </script>
 </head>
@@ -75,8 +82,6 @@
         目的地
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

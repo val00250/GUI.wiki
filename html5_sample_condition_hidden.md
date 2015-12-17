@@ -52,6 +52,13 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+	function initCondition(){
+        // 飛行機の条件は表示させない
+        conditonApp.setConfigure(conditonApp.CONDITON_PLANE,"hidden");
+        // 寝台列車の条件は表示させない
+        conditonApp.setConfigure(conditonApp.CONDITON_SLEEPERTRAIN,"hidden");
+	}
 // -->
 </script>
 </head>
@@ -75,8 +82,6 @@
         目的地
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

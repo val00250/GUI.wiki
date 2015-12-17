@@ -52,6 +52,13 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+	function initCondition(){
+        // 飛行機は利用しない
+        conditonApp.setCondition(conditonApp.CONDITON_PLANE,"never");
+        // 料金は定期券表示にする
+        conditonApp.setCondition(conditonApp.CONDITON_PRICETYPE,conditonApp.PRICE_TEIKI);
+	}
 // -->
 </script>
 </head>
@@ -75,8 +82,6 @@
         目的地
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

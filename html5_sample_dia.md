@@ -52,6 +52,11 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+    function initDateTime(){
+        // ダイヤ探索のみに制限
+        dateTimeApp.dispDateTime(dateTimeApp.SEARCHTYPE_DIA);
+    }
 // -->
 </script>
 </head>
@@ -75,8 +80,6 @@
         目的地
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

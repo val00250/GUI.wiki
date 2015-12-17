@@ -52,6 +52,12 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+	function searchWithTeiki(){
+        // セレクトボックスで指定した定期券を利用する
+        document.getElementById("passRoute").value = document.getElementById("teiki").options.item(document.getElementById("teiki").selectedIndex).value;
+        search();
+	}
 // -->
 </script>
 </head>
@@ -76,11 +82,21 @@
     </div>
     <div id="station2" style="width:100%;"></div>
 
-    <br>
+    <!-- 定期券の設定 -->
+    <div class="exp_sample_title">
+        利用する定期
+    </div>
+    <select id="teiki" class="exp_select">
+        <option value="高円寺:ＪＲ中央線快速:Up:東京">高円寺:ＪＲ中央線快速:Up:東京</option>
+        <option value="高円寺:ＪＲ中央線快速:Up:新宿:ＪＲ山手線内回り:Down:品川">高円寺:ＪＲ中央線快速:Up:新宿:ＪＲ山手線内回り:Down:品川</option>
+    </select>
+
+    <!-- 定期控除のパラメータ -->
+    <input type="hidden" id="passRoute" value="">
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">
-        <input class="exp_sample_btn" type="button" value="探索" onClick="Javascript:search();">
+        <input class="exp_sample_btn" type="button" value="探索" onClick="Javascript:searchWithTeiki();">
     </div>
 
     <!-- 経路表示パーツ -->

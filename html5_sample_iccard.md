@@ -52,6 +52,14 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+	function initCondition(){
+        // ICカードの金額算出も行う
+		conditonApp.setCondition(conditonApp.CONDITON_TICKETSYSTEMTYPE,"ic");
+        // 取得した金額の安い方を採用する
+		conditonApp.setCondition(conditonApp.CONDITON_PREFERREDTICKETORDER,"cheap");
+	}
+
 // -->
 </script>
 </head>
@@ -75,8 +83,6 @@
         目的地
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

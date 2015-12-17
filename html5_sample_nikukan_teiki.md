@@ -52,6 +52,29 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+    function initDateTime(){
+        // 平均経路探索のみに制限
+        dateTimeApp.dispDateTime(dateTimeApp.SEARCHTYPE_PLAIN);
+    }
+
+	function initStation(){
+        // 二区間定期の例
+		stationApp1.setStation("高円寺");
+		stationApp2.setStation("小竹向原");
+		stationApp3.setStation("豊洲");
+	}
+	function initCondition(){
+        // 二区間定期の計算を行う
+		conditonApp.setCondition(conditonApp.CONDITON_PRICETYPE,conditonApp.PRICE_TEIKI);
+		conditonApp.setConfigure(conditonApp.CONDITON_PRICETYPE,"hidden");
+        conditonApp.setCondition(conditonApp.CONDITON_NIKUKANTEIKI,true);
+        conditonApp.setConfigure(conditonApp.CONDITON_NIKUKANTEIKI,"hidden");
+	}
+	function initResult(){
+        // 再読み込みをオンにする
+        resultApp.setConfigure("PriceChangeRefresh", true);
+	}
 // -->
 </script>
 </head>
@@ -72,11 +95,13 @@
     </div>
     <div id="station1" style="width:100%;"></div>
     <div class="exp_sample_title">
-        目的地
+        経由地
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
+    <div class="exp_sample_title">
+        目的地
+    </div>
+    <div id="station3" style="width:100%;"></div>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

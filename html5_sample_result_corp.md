@@ -52,6 +52,19 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+    function coprCheck(){
+        // 路線のオブジェクトを指定して会社名を取得
+        var corpList = new Array();
+        var lineList = resultApp.getLineList().split(",");
+        for(var i=1;i<=lineList.length;i++){
+            var lineObject = resultApp.getLineObject(i);
+            if(typeof lineObject.corporation != 'undefined'){
+                corpList.push(lineObject.corporation);
+            }
+        }
+        alert("路線の運航会社一覧\n"+corpList.join("\n"));
+    }
 // -->
 </script>
 </head>
@@ -76,11 +89,9 @@
     </div>
     <div id="station2" style="width:100%;"></div>
 
-    <br>
-
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">
-        <input class="exp_sample_btn" type="button" value="探索" onClick="Javascript:search();">
+        <input class="exp_sample_btn" type="button" value="探索" onClick="Javascript:search(coprCheck);">
     </div>
 
     <!-- 経路表示パーツ -->

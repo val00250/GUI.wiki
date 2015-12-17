@@ -72,11 +72,25 @@
     </div>
     <div id="station1" style="width:100%;"></div>
     <div class="exp_sample_title">
-        目的地
+        経由地1
     </div>
     <div id="station2" style="width:100%;"></div>
-
-    <br>
+    <div class="exp_sample_title">
+        経由地2
+    </div>
+    <div id="station3" style="width:100%;"></div>
+    <div class="exp_sample_title">
+        経由地3
+    </div>
+    <div id="station4" style="width:100%;"></div>
+    <div class="exp_sample_title">
+        経由地4
+    </div>
+    <div id="station5" style="width:100%;"></div>
+    <div class="exp_sample_title">
+        目的地
+    </div>
+    <div id="station6" style="width:100%;"></div>
 
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">

@@ -52,6 +52,16 @@
 <script type="text/javascript">
 <!--
     var key = "keycode";
+
+    function setForm(){
+        // 経路の情報をテキストエリアにコピー
+        document.getElementById("resultData").value = resultApp.getResultString();
+    }
+
+    function restore(){
+        // 経路を復元する
+        resultApp.setResult(document.getElementById("resultData").value);
+    }
 // -->
 </script>
 </head>
@@ -76,15 +86,18 @@
     </div>
     <div id="station2" style="width:100%;"></div>
 
-    <br>
-
     <!-- 探索実行ボタン -->
     <div class="exp_sample_btn_area">
-        <input class="exp_sample_btn" type="button" value="探索" onClick="Javascript:search();">
+        <input class="exp_sample_btn" type="button" value="探索" onClick="Javascript:search(setForm);">
     </div>
 
     <!-- 経路表示パーツ -->
     <div id="result"></div>
+
+    <!-- サンプル用ボタン -->
+    <h3 class="exp_sample_header">JSONデータ</h3>
+    <input type="button" value="経路を再表示" onClick="Javascript:restore();">
+    <textarea id="resultData" style="width: 100%;height: 10em;"></textarea>
 
 </body>
 </html>
