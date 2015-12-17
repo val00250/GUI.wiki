@@ -20,7 +20,7 @@
 
 1. [指定した経路をPOSTする](html5_sample_result_post)
 1. [経路を保存する](html5_sample_result_save)
-1. [保存した経路を表示する](html5_sample_result_restore)
+1. [保存した経路を再表示する](html5_sample_result_restore)
 
 ## 経路探索基本的なカスタマイズ
 
@@ -33,12 +33,12 @@
 
 ## 経路探索精算向けカスタマイズ
 
-1. [探索結果の座席種別などを変更した際に再読み込みを行うかを指定する](html5_sample_price_refresh)
+1. [探索結果の座席種別などを変更した際に再読み込みを行う](html5_sample_price_refresh)
 1. [探索結果の座席種別などを変更できないようにする](html5_sample_price_change)
 
 ## 経路探索その他カスタマイズ
 
-1. [経路のポップアップを切り替える](html5_sample_result_popup)
+1. [経路をポップアップ表示する](html5_sample_result_popup)
 1. [初期表示を経路一覧にする](html5_sample_result_list)
 1. [ICカードの運賃を利用する](html5_sample_iccard)
 1. [二区間定期を調べる](html5_sample_nikukan_teiki)
