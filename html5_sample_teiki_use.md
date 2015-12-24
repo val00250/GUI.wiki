@@ -9,7 +9,7 @@
 
 ## 動作確認
 
- [デモを見る](http://val00250.github.io/webui/sample/sample_teiki_use.html)※
+ [デモを見る](http://ekispertwebservice.github.io/GUI/sample/sample_teiki_use.html)※
 
  ※デモでは出発地が"高円寺"固定となっておりますが、実際のサンプルでは自由に設定いただけます。
  ※デモではクッキーをオフにしております。

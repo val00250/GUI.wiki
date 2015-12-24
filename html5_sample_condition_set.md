@@ -6,7 +6,7 @@
 
 ## 動作確認
 
- [デモを見る](http://val00250.github.io/webui/sample/sample_condition_set.html)※
+ [デモを見る](http://ekispertwebservice.github.io/GUI/sample/sample_condition_set.html)※
 
  ※デモでは出発地が"高円寺"固定となっておりますが、実際のサンプルでは自由に設定いただけます。
  ※デモではクッキーをオフにしております。
