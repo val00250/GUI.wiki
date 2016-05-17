@@ -86,9 +86,18 @@ GUIは単体で実行できないため、あらかじめApacheやIISなどで�
 
 作業ファイル内に修正を行ったファイル一覧があるため、それぞれのファイルのヘッダにあるバージョン情報を書き換え
 
-'''
-Version:2016-05-17
-'''
+```
+/**
+ *  駅すぱあと Web サービス
+ *  探索条件パーツ
+ *  サンプルコード
+ *  https://github.com/EkispertWebService/GUI
+ *  
+ *  Version:2016-05-17
+ *  
+ *  Copyright (C) Val Laboratory Corporation. All rights reserved.
+ **/
+```
 
 ***
 
